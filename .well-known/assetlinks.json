@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.walid2666.quran",
+      "sha256_cert_fingerprints": [
+        "F0:CE:9D:AF:71:77:23:CC:6C:25:C3:D1:08:7F:22:39:B4:11:E9:69:59:AA:29:C3:C1:B8:9C:07:B0:56:35:79"
+      ]
+    }
+  }
+]
