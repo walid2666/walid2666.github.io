@@ -8,5 +8,17 @@
         "F0:CE:9D:AF:71:77:23:CC:6C:25:C3:D1:08:7F:22:39:B4:11:E9:69:59:AA:29:C3:C1:B8:9C:07:B0:56:35:79"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nilenation.aldhikr",
+      "sha256_cert_fingerprints": [
+        "B8:E1:28:D8:D9:14:E8:55:6A:C8:5C:E9:63:42:EB:1A:4E:8E:D8:7C:3F:A6:B1:D1:30:15:DF:88:EC:D5:F0:9E",
+        "5A:B6:71:EB:8C:8F:5C:D3:73:F1:E8:B7:3A:54:F1:E3:38:5B:11:BF:8D:14:C6:1C:F8:DD:2C:FA:3D:48:83:81",
+        "A4:2C:06:56:29:1E:1A:07:CC:28:72:0C:E0:C4:C0:B4:63:21:A2:94:21:5D:7B:AE:DB:0C:E6:AE:4C:08:F5:73"
+      ]
+    }
   }
 ]
